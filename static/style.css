@@ -1,0 +1,22 @@
+/* Custom styles for better integration with Bootstrap dark/light mode */
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    border: 1px solid var(--bs-border-color);
+    border-radius: .375rem;
+    padding: .375rem .75rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .page-link {
+    color: var(--bs-primary);
+}
+
+.dataTables_wrapper .dataTables_paginate .page-link:hover {
+    background-color: var(--bs-secondary-bg);
+}
+
+.dataTables_wrapper .dataTables_paginate .page-item.active .page-link {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
